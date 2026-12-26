@@ -1,0 +1,21 @@
+{
+  "agent_slug": "agent-short-post-creator",
+  "name": "推文帖子创作智能体",
+  "version": "1.0.0",
+  "maturity_status": "framework_ready_spec_3_6_pending",
+  "default_draft_base_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\草稿箱",
+  "default_archive_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\图文笔记\\社媒动态",
+  "references": {
+    "ai_assistant_card": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\创作规范\\1.3 AI 助理入门卡_v1.0.md",
+    "wechat_group_promo_spec": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\社群运营\\docs\\图文笔记微信社群转发与推广文案规范_v1.0.md"
+  },
+  "skills": {
+    "chatgpt_browser_copywriter": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-chatgpt-browser-copywriter",
+    "gemini_browser_copywriter": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-gemini-browser-copywriter"
+  },
+  "constraints": {
+    "enable_gemini_multi_round_review": false,
+    "enable_wechat_longform_audit": false,
+    "longform_group_promo_owner": "agent-image-text-note-creator"
+  }
+}
